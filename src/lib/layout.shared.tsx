@@ -7,7 +7,7 @@ export function baseOptions(): BaseLayoutProps {
     nav: {
       title: (
         <div className={"flex items-center gap-2"}>
-          <Image src={"/favicon.ico"} alt={appName} width={48} height={48} />
+          <Image src={"/favicon.ico"} alt={appName} width={36} height={36} />
           <span className={"hidden md:inline"}>{appName}</span>
         </div>
       ),
